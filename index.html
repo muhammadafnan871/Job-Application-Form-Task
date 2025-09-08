@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="css/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+</head>
+
+<body>
+    <div class="formBox">
+        <form>
+            
+            <fieldset>
+                <legend>Job Application Form</legend>
+                <div class="firstRow displayFlex">
+                <div>
+                    <label for="">First Name</label>
+                    <input class="input" autofocus placeholder="Enter Your First Name" type="text" required >
+                </div>
+                <div>
+                    <label for="">Last Name</label>
+                    <input class="input" placeholder="Enter Your Last Name" type="text" required >
+                </div>
+            </div>
+            
+            <div class="secondRow displayFlex">
+                <div>
+                    <label for="">Email</label>
+                    <input class="input" placeholder="Enter Your Email" type="email" required >
+                </div>
+                <div>
+                    <label for="">Mobile Number</label>
+                    <input class="input" placeholder="Enter Your Number" type="tel" required >
+                </div>
+            </div>
+            
+            <div class="thirdRow displayFlex">
+                <div>
+                    <label for="">Date Of Brith</label>
+                    <input class="input" type="datetime-local" required >
+                </div>
+                <div>
+                    <label  for="">State</label>
+                    <select class="input" required >
+                    <option value="">Select State</option>
+                    <optgroup label="Pakistan">
+                        <option value="">Khyber Pakhtunkhwa</option>
+                        <option value="">Punjab</option>
+                        <option value="">Sindh</option>
+                        <option value="">Balochistan</option>
+                        <option value="">Gilgit-Baltistan</option>
+                        <option value="">Azad Jammu and Kashmir</option>
+                    </optgroup>
+                    <optgroup label="India">
+                        <option value="">Andhra Pradesh</option>
+                        <option value="">Bihar</option>
+                        <option value="">Gujarat</option>
+                        <option value=""> Karnataka</option>
+                        <option value="">Uttar Pradesh</option>
+                        <option value="">Kerala</option>
+                        <option value="">Rajasthan</option>
+                    </optgroup>
+                    </select>
+                </div>
+            </div>
+            <div>
+                <label for="">Gender</label>
+                <div class="boder">
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other" required>
+                    <label for="other">Other</label>
+                </div>
+            </div>
+            <div>
+                <label for="" class="label address">Address</label>
+                <div>
+                    <textarea placeholder="Enter Your Address" class="textarea" name="" id="" cols="30" rows="5" required pattern="[a-zA-Z][12]"></textarea>
+                </div>
+            </div>
+            <div><label for="" class="label">Qualification</label>
+                <div class="boder">
+                    <input type="radio" id="matric" name="qualification" value="matric" required>
+                    <label for="matric">Matric</label>
+                    <input type="radio" id="intermediate" name="qualification" value="intermediate" required>
+                    <label for="intermediate">Intermediate</label>
+                    <input type="radio" id="bachelor" name="qualification" value="bachelor" required>
+                    <label for="bachelor">Bachelor's</label>
+                    <input type="radio" id="master" name="qualification" value="master" required>
+                    <label for="master">Master's</label>
+                </div>
+            </div>
+            <div>
+                <label for="" class="label">Upload Resume</label>
+                <input type="file"  class="boder textarea" required pattern="[pdf|doc|docx][22]">
+            </div>
+            <div class="btn">
+                <input type="submit" >
+                <input type="reset">
+            </div>
+            </fieldset>
+        </form>
+    </div>
+</body>
+
+</html>
